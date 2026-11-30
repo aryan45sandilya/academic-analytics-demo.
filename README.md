@@ -65,7 +65,7 @@ Click the example questions on the left in this order:
 | D | Star schema, schema metadata, allow-list | `backend/schema.py` |
 | D | Synthetic data generator (offline, seeded) | `backend/data_generator.py` |
 | E · Audit & evaluation | Audit log | `backend/audit.py` |
-| E | Evaluation harness, metrics, benchmark | `backend/evaluation.py`, `backend/benchmark.json` |
+| E | Evaluation harness, metrics, benchmark | `backend/evaluation.py`, `backend/data/benchmark.json` |
 
 ## Using the real Qwen model (optional)
 
@@ -109,3 +109,7 @@ use another model or server, set `QWEN_MODEL` or `OLLAMA_URL` before starting.
 | POST | `/api/regenerate` | `{seed}` → rebuild the synthetic database |
 
 Interactive API docs are at **http://127.0.0.1:8000/docs** while the server is running.
+
+## File organization
+
+Static query benchmarks are in `backend/data/benchmark.json`, separate from Python modules. Backend and frontend code retain their own folders; generated databases remain under the configured runtime data directory.

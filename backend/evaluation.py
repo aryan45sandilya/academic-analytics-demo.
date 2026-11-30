@@ -16,7 +16,7 @@ import statistics
 
 from . import config, executor, pipeline
 
-with open(config.ROOT / "backend" / "benchmark.json", encoding="utf-8") as fh:
+with open(config.ROOT / "backend" / "data" / "benchmark.json", encoding="utf-8") as fh:
     BENCHMARK = json.load(fh)
 
 
