@@ -113,3 +113,7 @@ Interactive API docs are at **http://127.0.0.1:8000/docs** while the server is r
 ## File organization
 
 Static query benchmarks are in `backend/data/benchmark.json`, separate from Python modules. Backend and frontend code retain their own folders; generated databases remain under the configured runtime data directory.
+
+## Walkthrough and local checks
+
+Offline mode runs with a deterministic SQL proposer and seeded local data. See the [code walkthrough](docs/query-pipeline.md) and [local verification guide](docs/query-pipeline-checks.md).
